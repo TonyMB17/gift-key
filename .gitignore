@@ -1,0 +1,4 @@
+# Archivos fuente de audio. La app usa los MP3 optimizados de sound/playlist/.
+sound/*.mp4
+sound/*.mpeg
+sound/*.m4a

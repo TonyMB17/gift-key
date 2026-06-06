@@ -1,0 +1,341 @@
+/* Estilos para sección de carta */
+
+.carta-section {
+  background: linear-gradient(180deg, rgba(14, 10, 36, 0.5), rgba(8, 22, 48, 0.45));
+}
+
+.carta-section .carta-wrapper {
+  width: min(900px, 100%);
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: clamp(32px, 6vw, 60px);
+}
+
+.carta-section .section-heading {
+  text-align: center;
+}
+
+.carta-section .carta__title {
+  font-size: clamp(1.8rem, 5vw, 2.6rem);
+}
+
+.carta-container {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #050706 0%, #0a0d0d 50%, #111513 100%);
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+}
+
+.carta-nav {
+  width: 100%;
+  max-width: 900px;
+  margin-bottom: 20px;
+}
+
+.carta-nav__back {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 20px;
+  border: 1px solid rgba(0, 217, 255, 0.3);
+  border-radius: 8px;
+  background: rgba(0, 217, 255, 0.1);
+  color: #00D9FF;
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 600;
+  transition: all 200ms ease;
+}
+
+.carta-nav__back:hover {
+  background: rgba(0, 217, 255, 0.2);
+  border-color: rgba(0, 217, 255, 0.6);
+  transform: translateX(-4px);
+}
+
+.carta-wrapper {
+  width: 100%;
+  max-width: 900px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 60px;
+}
+
+/* Efecto de Sobre (Opcional) */
+.envelope {
+  width: 100%;
+  max-width: 400px;
+  height: 250px;
+  perspective: 1000px;
+  cursor: pointer;
+}
+
+.envelope-body {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, #fff 0%, #f5f5f5 100%);
+  border: 2px solid #00D9FF;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 10px 40px rgba(0, 217, 255, 0.2);
+}
+
+.envelope-flap {
+  position: absolute;
+  top: -20px;
+  left: 0;
+  width: 100%;
+  height: 50%;
+  background: linear-gradient(135deg, #B700FF 0%, #8B00D0 100%);
+  clip-path: polygon(0 0, 50% 100%, 100% 0);
+  transform-origin: top;
+  animation: envelope-open 0.8s ease-out 1s forwards;
+}
+
+@keyframes envelope-open {
+  to {
+    transform: rotateX(-90deg);
+  }
+}
+
+.envelope-text {
+  font-family: var(--font-primary);
+  font-size: 1.8rem;
+  color: #333;
+  text-align: center;
+  margin: 0;
+}
+
+/* Carta */
+.carta {
+  width: 100%;
+  max-width: 700px;
+  padding: 60px 40px;
+  border: 2px solid rgba(0, 217, 255, 0.3);
+  border-radius: 12px;
+  background: linear-gradient(135deg, rgba(0, 217, 255, 0.05), rgba(183, 0, 255, 0.05));
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4), inset 0 0 30px rgba(0, 217, 255, 0.1);
+}
+
+.carta__header {
+  text-align: center;
+  margin-bottom: 40px;
+  padding-bottom: 30px;
+  border-bottom: 1px solid rgba(0, 217, 255, 0.2);
+}
+
+.carta__title {
+  font-family: var(--font-primary);
+  font-size: clamp(2rem, 6vw, 3rem);
+  color: #00D9FF;
+  margin: 0 0 10px 0;
+  font-weight: 400;
+  letter-spacing: 2px;
+}
+
+.carta__subtitle {
+  font-family: var(--font-secondary);
+  font-size: 0.95rem;
+  color: rgba(255, 255, 255, 0.7);
+  margin: 0;
+  font-weight: 400;
+}
+
+.carta__content {
+  line-height: 1.8;
+}
+
+.carta__saludo {
+  font-family: var(--font-primary);
+  font-size: 1.3rem;
+  color: #B700FF;
+  margin: 0 0 20px 0;
+  letter-spacing: 1px;
+}
+
+.carta__parrafo {
+  font-family: var(--font-secondary);
+  font-size: 1rem;
+  color: rgba(255, 255, 255, 0.85);
+  margin: 0 0 20px 0;
+  line-height: 1.8;
+}
+
+.carta__lista {
+  list-style: none;
+  padding: 0 0 0 20px;
+  margin: 20px 0 20px 0;
+}
+
+.carta__lista li {
+  font-family: var(--font-secondary);
+  font-size: 1rem;
+  color: rgba(255, 255, 255, 0.85);
+  margin-bottom: 10px;
+  padding-left: 20px;
+  position: relative;
+}
+
+.carta__lista li::before {
+  content: "💙";
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: #00D9FF;
+}
+
+.carta__cierre {
+  font-family: var(--font-secondary);
+  font-size: 1rem;
+  color: rgba(255, 255, 255, 0.85);
+  margin: 30px 0 20px 0;
+  font-style: italic;
+  padding: 20px;
+  border-left: 3px solid #B700FF;
+}
+
+.carta__firma {
+  font-family: var(--font-secondary);
+  font-size: 1rem;
+  color: #00D9FF;
+  margin: 30px 0 0 0;
+  font-weight: 600;
+}
+
+.carta__autor {
+  display: block;
+  margin-top: 8px;
+  font-size: 0.95rem;
+}
+
+.carta__footer {
+  text-align: center;
+  margin-top: 40px;
+  padding-top: 30px;
+  border-top: 1px solid rgba(0, 217, 255, 0.2);
+}
+
+.carta__fecha {
+  font-family: var(--font-secondary);
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.6);
+  margin: 0;
+  letter-spacing: 1px;
+}
+
+/* Acciones */
+.carta-actions {
+  width: 100%;
+  max-width: 700px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding-bottom: 40px;
+}
+
+.carta-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 40px;
+  border: 1px solid rgba(0, 217, 255, 0.5);
+  border-radius: 8px;
+  background: linear-gradient(135deg, rgba(0, 217, 255, 0.1), rgba(183, 0, 255, 0.1));
+  color: #00D9FF;
+  text-decoration: none;
+  font-family: var(--font-secondary);
+  font-size: 0.95rem;
+  font-weight: 600;
+  transition: all 200ms ease;
+  cursor: pointer;
+}
+
+.carta-button:hover {
+  background: linear-gradient(135deg, rgba(0, 217, 255, 0.2), rgba(183, 0, 255, 0.2));
+  border-color: rgba(0, 217, 255, 0.8);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 30px rgba(0, 217, 255, 0.3);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .carta-section .carta-wrapper {
+    gap: 32px;
+  }
+
+  .carta-container {
+    padding: 20px;
+    gap: 30px;
+  }
+
+  .carta {
+    padding: 40px 25px;
+  }
+
+  .carta__title {
+    font-size: clamp(1.8rem, 5vw, 2.5rem);
+  }
+
+  .carta__parrafo {
+    font-size: 0.95rem;
+  }
+
+  .envelope {
+    max-width: 300px;
+    height: 200px;
+  }
+
+  .envelope-text {
+    font-size: 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .carta-container {
+    padding: 15px;
+    gap: 20px;
+  }
+
+  .carta {
+    padding: 25px 15px;
+    border-radius: 8px;
+  }
+
+  .carta__title {
+    font-size: 1.5rem;
+    margin-bottom: 8px;
+  }
+
+  .carta__parrafo {
+    font-size: 0.9rem;
+    margin-bottom: 15px;
+  }
+
+  .carta__saludo {
+    font-size: 1.1rem;
+  }
+
+  .envelope {
+    display: none;
+  }
+
+  .carta-nav__back {
+    font-size: 0.85rem;
+    padding: 8px 15px;
+  }
+
+  .carta-button {
+    width: 100%;
+    padding: 12px 20px;
+    font-size: 0.9rem;
+  }
+}

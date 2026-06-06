@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/main.css" />
+    <link rel="stylesheet" href="css/anniversary.css" />
+    <link rel="stylesheet" href="css/carta.css" />
+    <link rel="stylesheet" href="css/sorpresa.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+    <link rel="icon" href="img/flowers.png" type="image/x-icon" />
+    <title>5 Meses Contigo</title>
+    <script src="auth.js"></script>
+  </head>
+  <body class="site-experience welcome-locked auth-active">
+    <div class="ambient-bg" aria-hidden="true"></div>
+    <div class="auth-screen" id="auth-gate">
+      <section class="auth-gate" aria-labelledby="authTitle">
+        <p class="auth-gate__eyebrow">Un regalo solo para ti</p>
+        <h1 class="auth-gate__title" id="authTitle">Para acceder a tu regalo...</h1>
+        <p class="auth-gate__question">Ingresa la fecha de nuestro primer beso</p>
+        <form class="auth-form" novalidate>
+          <label class="auth-label" for="auth-answer">Fecha</label>
+          <input
+            class="auth-input"
+            id="auth-answer"
+            name="auth-answer"
+            type="text"
+            inputmode="numeric"
+            autocomplete="off"
+            placeholder="dd-mm-aaaa"
+            required
+          />
+          <p class="auth-error" hidden>Esa no es la fecha correcta. Intentalo de nuevo 💙</p>
+          <button class="auth-submit" type="submit">Entrar al regalo</button>
+        </form>
+      </section>
+    </div>
+
+    <div id="site-content" hidden>
+      <section class="welcome-hero" id="welcome" aria-label="Bienvenida">
+        <div class="greetings" data-aos="fade-in" data-aos-duration="1200">
+          <span>H</span>
+          <span>o</span>
+          <span>l</span>
+          <span>a</span>
+          <span class="gap"></span>
+          <span>K</span>
+          <span>e</span>
+          <span>y</span>
+          <span>💝</span>
+        </div>
+        <div class="description" data-aos="fade-up" data-aos-delay="300" data-aos-duration="800">
+          <span>Una pequeña sorpresa por nuestros 5 meses juntos...</span>
+        </div>
+        <div class="button" data-aos="fade-up" data-aos-delay="600" data-aos-duration="800">
+          <button class="gift-cta" id="open-gift-btn" type="button">
+            <span class="gift-cta__label">Abre tu regalo ✨</span>
+            <span class="gift-cta__ring" aria-hidden="true"></span>
+          </button>
+        </div>
+        <div class="scroll-hint" aria-hidden="true">
+          <p class="scroll-hint__text">Toca el botón para descubrir tu sorpresa</p>
+          <span class="scroll-hint__arrow">↓</span>
+        </div>
+      </section>
+
+      <div id="gift-experience" class="gift-experience flower-experience" hidden aria-hidden="true">
+    <audio id="playlistAudio" preload="metadata"></audio>
+    <button class="music-fab" type="button" aria-label="Abrir playlist" aria-expanded="false">
+      <span class="music-fab__bars" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+      </span>
+    </button>
+    <section class="playlist-modal" aria-hidden="true">
+      <div class="playlist-modal__backdrop" data-close-playlist></div>
+      <div class="playlist-modal__panel" role="dialog" aria-modal="true" aria-labelledby="playlistTitle">
+        <button class="playlist-modal__close" type="button" aria-label="Cerrar playlist" data-close-playlist>x</button>
+        <p class="playlist-modal__eyebrow">Musica de fondo</p>
+        <h2 id="playlistTitle">Nuestra playlist</h2>
+        <p class="playlist-modal__current">Elige una cancion para comenzar</p>
+        <div class="playlist-tracks" role="list"></div>
+        <div class="playlist-controls" aria-label="Controles de musica">
+          <button class="playlist-control" type="button" data-action="previous" aria-label="Cancion anterior">Anterior</button>
+          <button class="playlist-control playlist-control--primary" type="button" data-action="toggle">Reproducir</button>
+          <button class="playlist-control" type="button" data-action="next" aria-label="Siguiente cancion">Siguiente</button>
+        </div>
+      </div>
+    </section>
+    <section class="flower-scene" id="flores" aria-label="Flores amarillas">
+    <div id="lyrics">
+     
+    </div>
+    <div class="flower-scene__message" data-aos="fade-up" data-aos-duration="1200">
+      <h1 class="titulo">
+        <span class="titulo__main">Estas flores son para ti.</span>
+        <span class="titulo__sub">Psdt: Además no se van a marchitar xd &lt;3</span>
+        <span class="titulo__thanks">Gracias por amarme.</span>
+      </h1>
+    </div>
+
+    <div class="flower-scene__stage" aria-hidden="true">
+    <div class="night"></div>
+    <div class="flowers">
+      <div class="flower flower--1">
+        <div class="flower__leafs flower__leafs--1">
+          <div class="flower__leaf flower__leaf--1"></div>
+          <div class="flower__leaf flower__leaf--2"></div>
+          <div class="flower__leaf flower__leaf--3"></div>
+          <div class="flower__leaf flower__leaf--4"></div>
+          <div class="flower__white-circle"></div>
+
+          <div class="flower__light flower__light--1"></div>
+          <div class="flower__light flower__light--2"></div>
+          <div class="flower__light flower__light--3"></div>
+          <div class="flower__light flower__light--4"></div>
+          <div class="flower__light flower__light--5"></div>
+          <div class="flower__light flower__light--6"></div>
+          <div class="flower__light flower__light--7"></div>
+          <div class="flower__light flower__light--8"></div>
+        </div>
+        <div class="flower__line">
+          <div class="flower__line__leaf flower__line__leaf--1"></div>
+          <div class="flower__line__leaf flower__line__leaf--2"></div>
+          <div class="flower__line__leaf flower__line__leaf--3"></div>
+          <div class="flower__line__leaf flower__line__leaf--4"></div>
+          <div class="flower__line__leaf flower__line__leaf--5"></div>
+          <div class="flower__line__leaf flower__line__leaf--6"></div>
+        </div>
+      </div>
+
+      <div class="flower flower--2">
+        <div class="flower__leafs flower__leafs--2">
+          <div class="flower__leaf flower__leaf--1"></div>
+          <div class="flower__leaf flower__leaf--2"></div>
+          <div class="flower__leaf flower__leaf--3"></div>
+          <div class="flower__leaf flower__leaf--4"></div>
+          <div class="flower__white-circle"></div>
+
+          <div class="flower__light flower__light--1"></div>
+          <div class="flower__light flower__light--2"></div>
+          <div class="flower__light flower__light--3"></div>
+          <div class="flower__light flower__light--4"></div>
+          <div class="flower__light flower__light--5"></div>
+          <div class="flower__light flower__light--6"></div>
+          <div class="flower__light flower__light--7"></div>
+          <div class="flower__light flower__light--8"></div>
+        </div>
+        <div class="flower__line">
+          <div class="flower__line__leaf flower__line__leaf--1"></div>
+          <div class="flower__line__leaf flower__line__leaf--2"></div>
+          <div class="flower__line__leaf flower__line__leaf--3"></div>
+          <div class="flower__line__leaf flower__line__leaf--4"></div>
+        </div>
+      </div>
+
+      <div class="flower flower--3">
+        <div class="flower__leafs flower__leafs--3">
+          <div class="flower__leaf flower__leaf--1"></div>
+          <div class="flower__leaf flower__leaf--2"></div>
+          <div class="flower__leaf flower__leaf--3"></div>
+          <div class="flower__leaf flower__leaf--4"></div>
+          <div class="flower__white-circle"></div>
+
+          <div class="flower__light flower__light--1"></div>
+          <div class="flower__light flower__light--2"></div>
+          <div class="flower__light flower__light--3"></div>
+          <div class="flower__light flower__light--4"></div>
+          <div class="flower__light flower__light--5"></div>
+          <div class="flower__light flower__light--6"></div>
+          <div class="flower__light flower__light--7"></div>
+          <div class="flower__light flower__light--8"></div>
+        </div>
+        <div class="flower__line">
+          <div class="flower__line__leaf flower__line__leaf--1"></div>
+          <div class="flower__line__leaf flower__line__leaf--2"></div>
+          <div class="flower__line__leaf flower__line__leaf--3"></div>
+          <div class="flower__line__leaf flower__line__leaf--4"></div>
+        </div>
+      </div>
+
+      <div class="grow-ans" style="--d: 1.2s">
+        <div class="flower__g-long">
+          <div class="flower__g-long__top"></div>
+          <div class="flower__g-long__bottom"></div>
+        </div>
+      </div>
+
+      <div class="growing-grass">
+        <div class="flower__grass flower__grass--1">
+          <div class="flower__grass--top"></div>
+          <div class="flower__grass--bottom"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--1"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--2"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--3"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--4"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--5"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--6"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--7"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--8"></div>
+          <div class="flower__grass__overlay"></div>
+        </div>
+      </div>
+
+      <div class="growing-grass">
+        <div class="flower__grass flower__grass--2">
+          <div class="flower__grass--top"></div>
+          <div class="flower__grass--bottom"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--1"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--2"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--3"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--4"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--5"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--6"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--7"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--8"></div>
+          <div class="flower__grass__overlay"></div>
+        </div>
+      </div>
+
+      <div class="grow-ans" style="--d: 2.4s">
+        <div class="flower__g-right flower__g-right--1">
+          <div class="leaf"></div>
+        </div>
+      </div>
+
+      <div class="grow-ans" style="--d: 2.8s">
+        <div class="flower__g-right flower__g-right--2">
+          <div class="leaf"></div>
+        </div>
+      </div>
+
+      <div class="grow-ans" style="--d: 2.8s">
+        <div class="flower__g-front">
+          <div
+            class="flower__g-front__leaf-wrapper flower__g-front__leaf-wrapper--1"
+          >
+            <div class="flower__g-front__leaf"></div>
+          </div>
+          <div
+            class="flower__g-front__leaf-wrapper flower__g-front__leaf-wrapper--2"
+          >
+            <div class="flower__g-front__leaf"></div>
+          </div>
+          <div
+            class="flower__g-front__leaf-wrapper flower__g-front__leaf-wrapper--3"
+          >
+            <div class="flower__g-front__leaf"></div>
+          </div>
+          <div
+            class="flower__g-front__leaf-wrapper flower__g-front__leaf-wrapper--4"
+          >
+            <div class="flower__g-front__leaf"></div>
+          </div>
+          <div
+            class="flower__g-front__leaf-wrapper flower__g-front__leaf-wrapper--5"
+          >
+            <div class="flower__g-front__leaf"></div>
+          </div>
+          <div
+            class="flower__g-front__leaf-wrapper flower__g-front__leaf-wrapper--6"
+          >
+            <div class="flower__g-front__leaf"></div>
+          </div>
+          <div
+            class="flower__g-front__leaf-wrapper flower__g-front__leaf-wrapper--7"
+          >
+            <div class="flower__g-front__leaf"></div>
+          </div>
+          <div
+            class="flower__g-front__leaf-wrapper flower__g-front__leaf-wrapper--8"
+          >
+            <div class="flower__g-front__leaf"></div>
+          </div>
+          <div class="flower__g-front__line"></div>
+        </div>
+      </div>
+
+      <div class="grow-ans" style="--d: 3.2s">
+        <div class="flower__g-fr">
+          <div class="leaf"></div>
+          <div class="flower__g-fr__leaf flower__g-fr__leaf--1"></div>
+          <div class="flower__g-fr__leaf flower__g-fr__leaf--2"></div>
+          <div class="flower__g-fr__leaf flower__g-fr__leaf--3"></div>
+          <div class="flower__g-fr__leaf flower__g-fr__leaf--4"></div>
+          <div class="flower__g-fr__leaf flower__g-fr__leaf--5"></div>
+          <div class="flower__g-fr__leaf flower__g-fr__leaf--6"></div>
+          <div class="flower__g-fr__leaf flower__g-fr__leaf--7"></div>
+          <div class="flower__g-fr__leaf flower__g-fr__leaf--8"></div>
+        </div>
+      </div>
+
+      <div class="long-g long-g--0">
+        <div class="grow-ans" style="--d: 3s">
+          <div class="leaf leaf--0"></div>
+        </div>
+        <div class="grow-ans" style="--d: 2.2s">
+          <div class="leaf leaf--1"></div>
+        </div>
+        <div class="grow-ans" style="--d: 3.4s">
+          <div class="leaf leaf--2"></div>
+        </div>
+        <div class="grow-ans" style="--d: 3.6s">
+          <div class="leaf leaf--3"></div>
+        </div>
+      </div>
+
+      <div class="long-g long-g--1">
+        <div class="grow-ans" style="--d: 3.6s">
+          <div class="leaf leaf--0"></div>
+        </div>
+        <div class="grow-ans" style="--d: 3.8s">
+          <div class="leaf leaf--1"></div>
+        </div>
+        <div class="grow-ans" style="--d: 4s">
+          <div class="leaf leaf--2"></div>
+        </div>
+        <div class="grow-ans" style="--d: 4.2s">
+          <div class="leaf leaf--3"></div>
+        </div>
+      </div>
+
+      <div class="long-g long-g--2">
+        <div class="grow-ans" style="--d: 4s">
+          <div class="leaf leaf--0"></div>
+        </div>
+        <div class="grow-ans" style="--d: 4.2s">
+          <div class="leaf leaf--1"></div>
+        </div>
+        <div class="grow-ans" style="--d: 4.4s">
+          <div class="leaf leaf--2"></div>
+        </div>
+        <div class="grow-ans" style="--d: 4.6s">
+          <div class="leaf leaf--3"></div>
+        </div>
+      </div>
+
+      <div class="long-g long-g--3">
+        <div class="grow-ans" style="--d: 4s">
+          <div class="leaf leaf--0"></div>
+        </div>
+        <div class="grow-ans" style="--d: 4.2s">
+          <div class="leaf leaf--1"></div>
+        </div>
+        <div class="grow-ans" style="--d: 3s">
+          <div class="leaf leaf--2"></div>
+        </div>
+        <div class="grow-ans" style="--d: 3.6s">
+          <div class="leaf leaf--3"></div>
+        </div>
+      </div>
+
+      <div class="long-g long-g--4">
+        <div class="grow-ans" style="--d: 4s">
+          <div class="leaf leaf--0"></div>
+        </div>
+        <div class="grow-ans" style="--d: 4.2s">
+          <div class="leaf leaf--1"></div>
+        </div>
+        <div class="grow-ans" style="--d: 3s">
+          <div class="leaf leaf--2"></div>
+        </div>
+        <div class="grow-ans" style="--d: 3.6s">
+          <div class="leaf leaf--3"></div>
+        </div>
+      </div>
+
+      <div class="long-g long-g--5">
+        <div class="grow-ans" style="--d: 4s">
+          <div class="leaf leaf--0"></div>
+        </div>
+        <div class="grow-ans" style="--d: 4.2s">
+          <div class="leaf leaf--1"></div>
+        </div>
+        <div class="grow-ans" style="--d: 3s">
+          <div class="leaf leaf--2"></div>
+        </div>
+        <div class="grow-ans" style="--d: 3.6s">
+          <div class="leaf leaf--3"></div>
+        </div>
+      </div>
+
+      <div class="long-g long-g--6">
+        <div class="grow-ans" style="--d: 4.2s">
+          <div class="leaf leaf--0"></div>
+        </div>
+        <div class="grow-ans" style="--d: 4.4s">
+          <div class="leaf leaf--1"></div>
+        </div>
+        <div class="grow-ans" style="--d: 4.6s">
+          <div class="leaf leaf--2"></div>
+        </div>
+        <div class="grow-ans" style="--d: 4.8s">
+          <div class="leaf leaf--3"></div>
+        </div>
+      </div>
+
+      <div class="long-g long-g--7">
+        <div class="grow-ans" style="--d: 3s">
+          <div class="leaf leaf--0"></div>
+        </div>
+        <div class="grow-ans" style="--d: 3.2s">
+          <div class="leaf leaf--1"></div>
+        </div>
+        <div class="grow-ans" style="--d: 3.5s">
+          <div class="leaf leaf--2"></div>
+        </div>
+        <div class="grow-ans" style="--d: 3.6s">
+          <div class="leaf leaf--3"></div>
+        </div>
+      </div>
+    </div>
+    </div>
+    </section>
+    <main class="memory-page">
+      <section class="story-intro reveal-section" id="story" aria-labelledby="storyIntroTitle">
+        <div class="story-intro__media">
+          <img src="img/mes5/PXL_20260502_140702515.PORTRAIT.webp" alt="Recuerdo especial del quinto mes" />
+        </div>
+        <div class="story-intro__copy">
+          <p class="eyebrow">Cinco meses</p>
+          <h2 id="storyIntroTitle">Nuestra historia en pequenos instantes</h2>
+          <p>
+            Cada foto guarda una parte de lo que hemos vivido: dias simples,
+            salidas bonitas, risas y momentos que se volvieron especiales.
+          </p>
+        </div>
+      </section>
+      <section class="timeline-section reveal-section" id="timeline" aria-labelledby="timelineTitle">
+        <div class="section-heading">
+          <p class="eyebrow">Mes a mes</p>
+          <h2 id="timelineTitle">Linea de tiempo</h2>
+        </div>
+        <div class="timeline-track timeline-track--vertical" id="timelineTrack" aria-label="Recuerdos por mes"></div>
+      </section>
+      <section class="gallery-section reveal-section" id="gallery" aria-labelledby="galleryTitle">
+        <div class="section-heading">
+          <p class="eyebrow">Instantes favoritos</p>
+          <h2 id="galleryTitle">Galeria de fotos</h2>
+        </div>
+        <div class="gallery-grid" id="galleryGrid"></div>
+      </section>
+
+      <section class="carta-section reveal-section" id="carta" aria-labelledby="cartaTitle">
+        <div class="section-heading" data-aos="fade-up" data-aos-duration="800">
+          <p class="eyebrow">Para ti</p>
+          <h2 id="cartaTitle">Una carta</h2>
+        </div>
+        <div class="carta-wrapper">
+          <div class="envelope" data-aos="flip-left" data-aos-duration="1000">
+            <div class="envelope-flap"></div>
+            <div class="envelope-body">
+              <p class="envelope-text">Para: Key 💙💜</p>
+            </div>
+          </div>
+          <article class="carta" data-aos="fade-up" data-aos-delay="300" data-aos-duration="1000">
+            <div class="carta__header">
+              <h3 class="carta__title">Ya van 5 mesecitos</h3>
+              <p class="carta__subtitle">Aguantándome jajaja ❤️</p>
+            </div>
+            <div class="carta__content">
+              <p class="carta__saludo">¡Hola, Key!</p>
+              <p class="carta__parrafo">
+                Felices 5 meses, mi amor. De verdad que lo primero que tengo que hacer hoy es agradacerte
+                por aguantar mi forma de ser todo este tiempo. Gracias en serio por tener tanta paciencia
+                y por estar aquí conmigo.
+              </p>
+              <p class="carta__parrafo">
+                No tienes idea de lo bien que la paso contigo. Me encanta cómo eres, cómo me tratas y la
+                vibra que tenemos. Contigo me siento en confianza, literal como un niño que puede hacer
+                sus tonterías sin miedo a que lo juzguen (o que no lo juzguen mucho), y eso se siente genial.
+              </p>
+              <p class="carta__parrafo">
+                Cada día me enamoro más de ti, te quiero muchisimo. Espero que esto sea solo el principio
+                y que sigamos sumando un montón de momentos y recuerdos juntos.
+              </p>
+              <p class="carta__cierre">Gracias por estos 5 meses tan increibles, Key.</p>
+              <p class="carta__firma">
+                Con amor,<br />
+                <span class="carta__autor">Anthony</span>
+              </p>
+            </div>
+            <div class="carta__footer">
+              <p class="carta__fecha">6 de junio de 2026</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="sorpresa-section reveal-section" id="sorpresa" aria-labelledby="sorpresaTitle">
+        <div class="sorpresa-content">
+          <div class="section-heading" data-aos="fade-up" data-aos-duration="800">
+            <p class="eyebrow">El final</p>
+            <h2 id="sorpresaTitle" class="sorpresa-title">
+              Gracias por estos 5 meses.<br />Quiero seguir creando recuerdos contigo.
+            </h2>
+          </div>
+          <p class="sorpresa-subtitle" data-aos="fade-up" data-aos-duration="800" data-aos-delay="200">
+            Te quiero más de lo que imaginas
+          </p>
+          <div class="sorpresa-message" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="400">
+            <p class="sorpresa-text">
+              No hay final en esta historia, porque cada día es un nuevo comienzo.
+            </p>
+            <p class="sorpresa-text">
+              Cada momento contigo es especial, cada risa es un regalo, cada instante importa.
+            </p>
+            <p class="sorpresa-text">
+              Esto es solo el comienzo de todo lo que podemos ser juntos.
+            </p>
+          </div>
+          <div class="hearts-container" data-aos="fade-in" data-aos-delay="600" data-aos-duration="800">
+            <div class="heart heart-1">💙</div>
+            <div class="heart heart-2">💜</div>
+            <div class="heart heart-3">💙</div>
+            <div class="heart heart-4">💜</div>
+            <div class="heart heart-5">💙</div>
+          </div>
+          <div class="sorpresa-actions" data-aos="fade-up" data-aos-duration="800" data-aos-delay="800">
+            <a href="#flores" class="sorpresa-button sorpresa-button--secondary">
+              🌸 Volver a las flores
+            </a>
+          </div>
+          <p class="sorpresa-final" data-aos="fade-up" data-aos-duration="800" data-aos-delay="1000">
+            Te amo, Key. Aquí está tu regalo. Espero que te encante. 💙💜
+          </p>
+        </div>
+      </section>
+    </main>
+      </div>
+    </div>
+    <canvas id="confetti" aria-hidden="true"></canvas>
+    <div class="photo-viewer" aria-hidden="true">
+      <button class="photo-viewer__close" type="button" aria-label="Cerrar foto">x</button>
+      <button class="photo-viewer__nav photo-viewer__nav--prev" type="button" aria-label="Foto anterior">‹</button>
+      <div class="photo-viewer__stage">
+        <img class="photo-viewer__image" src="" alt="" draggable="false" />
+        <p class="photo-viewer__counter" aria-live="polite"></p>
+        <p class="photo-viewer__hint">Desliza para ver más fotos</p>
+      </div>
+      <button class="photo-viewer__nav photo-viewer__nav--next" type="button" aria-label="Siguiente foto">›</button>
+    </div>
+    <script src="anim.js"></script>
+    <script src="playlist.js"></script>
+    <script src="recuerdos.js"></script>
+    <script src="sorpresa.js"></script>
+    <script src="main.js"></script>
+    <script src="app.js"></script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  </body>
+</html>
